@@ -159,9 +159,7 @@ GEM
       concurrent-ruby (~> 1.0)
     icons (0.11.0)
       nokogiri (~> 1.16, >= 1.16.4)
-    image_processing (1.14.0)
-      mini_magick (>= 4.9.5, < 6)
-      ruby-vips (>= 2.0.17, < 3)
+    image_processing (2.3.4)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -210,8 +208,6 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mini_magick (5.4.2)
-      logger
     mini_mime (1.1.5)
     minitest (6.1.0)
       drb (~> 2.0)
@@ -369,7 +365,6 @@ GEM
     ruby-vips (2.3.0)
       ffi (~> 1.12)
       logger
-    ruby_http_client (3.6.0)
     rubyzip (3.10.2)
     securerandom (0.4.1)
     selenium-webdriver (4.55.0)
@@ -377,8 +372,6 @@ GEM
       logger (~> 1.4)
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
-    sendgrid-ruby (6.7.0)
-      ruby_http_client (~> 3.4)
     solid_cable (4.1.0)
       actioncable (>= 7.2)
       activejob (>= 7.2)
@@ -462,7 +455,7 @@ DEPENDENCIES
   commonmarker
   debug
   heroicon
-  image_processing (~> 1.2)
+  image_processing (~> 2.3)
   importmap-rails
   jbuilder
   kamal
@@ -474,9 +467,9 @@ DEPENDENCIES
   rails (~> 8.1.2)
   rails_icons (~> 1.8)
   rubocop-rails-omakase
+  ruby-vips
   rubyzip
   selenium-webdriver
-  sendgrid-ruby
   solid_cable
   solid_cache
   solid_queue
