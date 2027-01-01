@@ -38,7 +38,9 @@
         nix run
       ''; 
       in pkgs.mkShell {
-        buildInputs = [ pkgs.ruby pkgs.libyaml pkgs.watchman dev ];
+        buildInputs = [ pkgs.ruby_3_4 pkgs.libyaml pkgs.openssl pkgs.pkg-config pkgs.watchman pkgs.vips dev ];
+        # ruby-vips loads libvips with dlopen, which does not see nix store paths on its own
+        LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath [ pkgs.vips ];
       };
 
       process-compose.default = {
