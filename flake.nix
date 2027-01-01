@@ -38,7 +38,7 @@
         nix run
       ''; 
       in pkgs.mkShell {
-        buildInputs = [ pkgs.ruby pkgs.libyaml pkgs.watchman dev ];
+        buildInputs = [ pkgs.ruby_3_4 pkgs.libyaml pkgs.openssl pkgs.pkg-config pkgs.watchman dev ];
       };
 
       process-compose.default = {
